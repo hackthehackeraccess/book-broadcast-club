@@ -80,3 +80,7 @@ deliberately not used because of its promotional badge/popup.)
 - Paid features are labelled as paid, with the $255 fee published upfront.
 - No invented audience numbers, testimonials, hosts or past interviews.
 - No guarantee of book sales is made anywhere on the site.
+
+
+## Contact form
+The submit page uses FormSubmit AJAX delivery to the owner inbox. No email address is displayed on the website. The first submission triggers a one-time FormSubmit activation email to the owner inbox; click activate once, then enquiries arrive by email. FormSubmit can later provide a random alias endpoint to hide the address even in script.js.
